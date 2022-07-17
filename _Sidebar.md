@@ -1,4 +1,0 @@
-+ Pawns
-+ Items
-+ Plants
-+ Events
